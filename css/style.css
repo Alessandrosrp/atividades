@@ -1,0 +1,25 @@
+empresa-ficticia/
+│
+├── index.html         
+├── css/
+│   └── style.css      
+└── img/
+    └── servico1.jpg    
+    └── servico2.jpg
+    └── servico3.jpg
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #d31010;
+}
+
+.card-title {
+  color: #e2e9f0;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
